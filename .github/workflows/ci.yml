@@ -1,0 +1,48 @@
+name: Package checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  style:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ruff==0.14.10
+      - run: python -m ruff check src tests tools examples datasets
+      - run: python -m ruff format --check src tests tools examples datasets
+  package:
+    # Python 3.9 has no setup-python build for Ubuntu 26.04.
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - {os: ubuntu-24.04, python: '3.9'}
+          - {os: ubuntu-24.04, python: '3.12'}
+          - {os: ubuntu-24.04, python: '3.13'}
+          - {os: windows-latest, python: '3.12'}
+    defaults:
+      run:
+        shell: bash
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --upgrade pip build twine pytest
+      - run: python -m build
+      - run: python -m twine check --strict dist/*.whl dist/*.tar.gz
+      # Hosted runners have no GPU; CUDA wheels can exhaust their disk space.
+      - run: python -m pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install --no-cache-dir dist/*.whl
+      - run: python -m pip check
+      - run: python -I -m pytest -ra tests
+      - run: python tools/check_wheel.py
+      - run: python examples/predict.py --help
+      - run: python examples/personalize.py --help
+      - run: python tools/export_source.py

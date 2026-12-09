@@ -1,0 +1,69 @@
+name: Release model checks
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  release-validation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and install the wheel
+        run: |
+          python -m pip install --upgrade pip build twine pytest psutil
+          python -m build
+          python -m twine check --strict dist/*.whl dist/*.tar.gz
+          python -m pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --no-cache-dir dist/*.whl
+          python -m pip check
+          python -I -m pytest -ra tests
+          python tools/check_wheel.py
+      - name: Match the release tag to the installed package
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          python - <<'PY'
+          import os
+          from importlib.metadata import version
+          expected = 'v' + version('salunblo')
+          actual = os.environ['GITHUB_REF_NAME']
+          if actual != expected:
+              raise SystemExit(f'Tag {actual} does not match package {expected}')
+          PY
+      - name: Pinned weights, full calibration and profile roundtrip
+        working-directory: ${{ runner.temp }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python "$GITHUB_WORKSPACE/tools/smoke_model.py" --device cpu --profile --allow-download --require-installed --cache-dir "$RUNNER_TEMP/model-cache" --output "$RUNNER_TEMP/model-smoke" --report "$GITHUB_WORKSPACE/release-check/online.json"
+      - name: Offline replay in a fresh process
+        working-directory: ${{ runner.temp }}
+        env:
+          HF_HUB_OFFLINE: '1'
+        run: |
+          python "$GITHUB_WORKSPACE/tools/smoke_model.py" --device cpu --profile --reuse-profile --require-installed --cache-dir "$RUNNER_TEMP/model-cache" --output "$RUNNER_TEMP/model-smoke" --report "$GITHUB_WORKSPACE/release-check/offline.json"
+      - name: Record validated source and artifact hashes
+        run: |
+          git rev-parse HEAD > release-check/commit.txt
+          sha256sum dist/*.whl dist/*.tar.gz > release-check/SHA256SUMS
+      - name: Upload validated release artifacts and receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: validated-release-${{ github.sha }}
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+            release-check/*
+          if-no-files-found: error

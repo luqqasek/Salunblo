@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this release when using Salunblo in research."
+title: "Salunblo"
+type: software
+authors:
+  - family-names: "Pszenny"
+    given-names: "Łukasz"
+version: 0.1.1
+date-released: 2026-12-09
+repository-code: "https://github.com/luqqasek/Salunblo"
+url: "https://github.com/luqqasek/Salunblo/releases/tag/v0.1.1"
