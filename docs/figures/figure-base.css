@@ -1,0 +1,299 @@
+/* === FIGURE BASE CSS === */
+/* Include this file's full contents in every generated figure HTML. */
+/* Override :root variables with the chosen style preset's values. */
+
+/* === CSS CUSTOM PROPERTIES (Default: Top Conference) === */
+:root {
+  /* Background and layout */
+  --fig-bg: #f4f5f7;
+  --fig-panel-bg: #ffffff;
+
+  /* Typography colors */
+  --fig-ink: #1a1a1a;
+  --fig-muted: #6b7280;
+
+  /* Structural colors */
+  --fig-line: #d1d5db;
+  --fig-accent: #2563eb;
+  --fig-guide: rgba(37, 99, 235, 0.28);
+
+  /* Diagram node colors */
+  --fig-node-fill: rgba(37, 99, 235, 0.08);
+  --fig-node-stroke: #2563eb;
+
+  /* Category colors (for color-coded diagrams) */
+  --fig-cat-1: #2563eb;
+  --fig-cat-2: #059669;
+  --fig-cat-3: #d97706;
+  --fig-cat-4: #7c3aed;
+  --fig-cat-5: #dc2626;
+
+  /* Typography — Arial default, 3-tier font size system (7pt standard) */
+  --fig-font-label: Arial, Helvetica, sans-serif;
+  --fig-font-body: Arial, Helvetica, sans-serif;
+  --fig-label-size: 28px;       /* ~8pt panel labels */
+  --fig-body-size: 25px;        /* ~7pt body/standard */
+  --fig-annotation-size: 21px;  /* ~6pt annotations */
+  --fig-panel-label-weight: 700;
+
+  /* Stroke widths */
+  --fig-stroke-width: 2;
+
+  /* UI chrome */
+  --fig-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+  --fig-ui-font: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* === RESET === */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--fig-bg);
+  color: var(--fig-ink);
+  font-family: var(--fig-ui-font);
+}
+
+body {
+  padding: 20px;
+}
+
+/* === APP SHELL === */
+.app-shell {
+  display: grid;
+  gap: 16px;
+}
+
+/* === REVIEW TOOLBAR === */
+.review-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.review-meta {
+  color: var(--fig-muted);
+  font-size: 14px;
+}
+
+.review-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.review-controls button {
+  border: 1px solid var(--fig-line);
+  background: white;
+  color: var(--fig-ink);
+  border-radius: 999px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.review-controls button:hover {
+  background: #f3f4f6;
+  border-color: var(--fig-accent);
+}
+
+.review-controls button.active {
+  background: var(--fig-accent);
+  color: white;
+  border-color: var(--fig-accent);
+}
+
+/* === FIGURE VIEWPORT === */
+.figure-stage {
+  overflow: auto;
+}
+
+.figure-viewport {
+  background: white;
+  border: 1px solid var(--fig-line);
+  border-radius: 18px;
+  box-shadow: var(--fig-shadow);
+  padding: 18px;
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+}
+
+.figure-canvas {
+  width: min(100%, 1200px);
+  height: auto;
+  background: white;
+}
+
+/* === PANEL FRAMES === */
+.panel-frame {
+  fill: var(--fig-panel-bg);
+  stroke: var(--fig-line);
+  stroke-width: 1.5;
+}
+
+/* === PANEL LABELS === */
+.panel-label {
+  font-family: var(--fig-font-label);
+  font-size: var(--fig-label-size);
+  font-weight: var(--fig-panel-label-weight);
+  fill: var(--fig-ink);
+}
+
+/* === FIGURE TEXT === */
+.figure-text,
+.legend-text,
+.annotation-text {
+  font-family: var(--fig-font-body);
+  fill: var(--fig-ink);
+}
+
+.legend-text,
+.annotation-text {
+  font-size: var(--fig-annotation-size);
+}
+
+/* === ANNOTATION GEOMETRY === */
+.scale-bar,
+.annotation-line,
+.connector-line {
+  stroke: var(--fig-ink);
+  stroke-width: var(--fig-stroke-width);
+  fill: none;
+}
+
+.roi-box {
+  fill: none;
+  stroke: var(--fig-ink);
+  stroke-width: var(--fig-stroke-width);
+}
+
+/* === DIAGRAM CREATION ELEMENTS === */
+.diagram-node {
+  fill: var(--fig-node-fill);
+  stroke: var(--fig-node-stroke);
+  stroke-width: var(--fig-stroke-width);
+}
+
+.diagram-text {
+  font-family: var(--fig-font-body);
+  font-size: var(--fig-body-size);
+  fill: var(--fig-ink);
+}
+
+.diagram-connector {
+  stroke: var(--fig-ink);
+  stroke-width: var(--fig-stroke-width);
+  fill: none;
+}
+
+.dimension-label {
+  font-family: "SF Mono", "Fira Code", Consolas, monospace;
+  font-size: 12px;
+  fill: var(--fig-muted);
+}
+
+/* === REVIEW GUIDES === */
+.review-guide {
+  stroke: var(--fig-guide);
+  stroke-width: 1;
+  stroke-dasharray: 6 4;
+}
+
+[data-review-only="true"] {
+  display: block;
+}
+
+.guides-hidden [data-review-only="true"] {
+  display: none;
+}
+
+/* === INLINE EDITING (screen only) === */
+[data-editable] {
+  cursor: pointer;
+}
+
+.edit-mode [data-editable]:hover {
+  outline: 2px dashed var(--fig-accent);
+  outline-offset: 2px;
+}
+
+.fig-selected {
+  outline: 2px solid var(--fig-accent) !important;
+  outline-offset: 2px;
+}
+
+.fig-resize-handle {
+  fill: var(--fig-accent);
+  stroke: white;
+  stroke-width: 1;
+  cursor: nwse-resize;
+}
+
+/* Editable text cursor hint */
+.edit-mode text[data-editable] {
+  cursor: text;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  body { padding: 12px; }
+  .figure-viewport { padding: 10px; border-radius: 12px; }
+}
+
+/* === PRINT / PDF EXPORT === */
+@media print {
+  /* Suppress browser headers/footers by removing page margins */
+  @page {
+    margin: 0;
+  }
+
+  /* Hide all review UI */
+  .review-toolbar,
+  .review-controls,
+  .review-meta {
+    display: none !important;
+  }
+
+  /* Hide review guides */
+  [data-review-only="true"] {
+    display: none !important;
+  }
+
+  /* Hide editing UI */
+  .fig-selected,
+  .fig-resize-handle {
+    display: none !important;
+  }
+
+  /* Remove viewport decoration */
+  body {
+    padding: 0;
+    background: white;
+  }
+
+  .figure-viewport {
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+    min-height: auto;
+  }
+
+  .figure-stage {
+    overflow: visible;
+  }
+
+  .figure-canvas {
+    width: 100%;
+  }
+
+  .app-shell {
+    gap: 0;
+  }
+}

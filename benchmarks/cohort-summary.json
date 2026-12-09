@@ -1,0 +1,37 @@
+{
+  "measured_run": "retrain-s7",
+  "source_report_sha256": "2a419c430b741cd7651679ef19a0c27dbefeddecffd929d9380481e4e0c7e695",
+  "cohort_sha256": "03afd0ca967df1e9430998381fe97e7e35fb9eecb522fb6544d677a317c09f9d",
+  "counts": {
+    "fiwi": {
+      "observations": 1526,
+      "images": 149,
+      "verified_observers": 11,
+      "fixations": 27181
+    },
+    "mobile_ui": {
+      "observations": 938,
+      "images": 39,
+      "verified_observers": 30,
+      "fixations": 8055
+    },
+    "ueyes": {
+      "observations": 742,
+      "images": 108,
+      "verified_observers": 18,
+      "fixations": 11215
+    },
+    "adserp": {
+      "observations": 280,
+      "images": 280,
+      "verified_observers": 47,
+      "fixations": 3426
+    },
+    "websaliency": {
+      "observations": 58,
+      "images": 58,
+      "verified_observers": 0,
+      "fixations": 17624
+    }
+  }
+}

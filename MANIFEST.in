@@ -1,0 +1,22 @@
+include README.md LICENSE CITATION.cff LICENSING.md THIRD_PARTY.md
+recursive-include docs *.md
+recursive-include docs/figures *.svg *.pdf *.html *.css
+recursive-include examples *.py *.md
+recursive-include tools *.py
+recursive-include tools *.ps1
+include tools/requirements*.txt
+recursive-include assets *.png
+recursive-include benchmarks *.md *.csv *.json *.png
+include datasets/*.py datasets/*.md
+recursive-include tests *.py
+recursive-include src/salunblo/_vendor LICENSE* NOTICE* *.txt
+include src/salunblo/_vendor/README.md
+prune .local-archive
+prune .venv
+prune .venv-training
+prune datasets/raw
+prune datasets/prepared
+prune training-runs
+prune build
+prune dist
+global-exclude *.py[cod] .DS_Store
