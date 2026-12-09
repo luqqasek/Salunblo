@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "salunblo"
 dynamic = ["version"]
 description = "Personalized visual attention and selective image blur"
-authors = [{name = "Łukasz Pszenny"}]
+authors = [{name = "Lukas Pszenny"}]
 readme = "README.md"
 license = "PolyForm-Noncommercial-1.0.0"
 license-files = ["LICENSE", "LICENSING.md", "THIRD_PARTY.md", "src/salunblo/_vendor/CLIP-LICENSE.txt", "src/salunblo/_vendor/dinov2/LICENSE", "src/salunblo/_vendor/README.md"]

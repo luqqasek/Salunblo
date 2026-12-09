@@ -23,8 +23,6 @@ reusable profile from their previous images and eye fixations, then use it to
 predict attention on unseen screens. Without a profile, Salunblo returns a
 population attention map. Both modes use the same Python API.
 
-**Author:** Łukasz Pszenny.
-
 [Code](https://github.com/luqqasek/Salunblo) ·
 [Quick start](#quick-start) · [Architecture](#architecture) ·
 [Evaluation](#evaluation) · [Limitations](#intended-use-and-limitations) ·
@@ -315,7 +313,7 @@ subject to their upstream terms. See [THIRD_PARTY.md](THIRD_PARTY.md) for proven
 
 ```bibtex
 @software{salunblo_2026,
-  author = {Pszenny, Łukasz},
+  author = {Pszenny, Lukas},
   title = {Salunblo},
   version = {0.1.1},
   year = {2026},

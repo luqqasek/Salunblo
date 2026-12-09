@@ -6,8 +6,6 @@ Salunblo predicts where a person is likely to look in an image. Create a reusabl
 profile from that person's images and eye fixations, then predict attention on new
 images. Without a profile, the same API returns a population prediction.
 
-**Author:** Łukasz Pszenny.
-
 [Model weights](https://huggingface.co/luqqasek/Salunblo) · [Examples](examples/README.md) · [Architecture](docs/architecture.md) · [Benchmarks](benchmarks/README.md) · [Training](docs/training.md)
 
 ![Two people, one webpage, different attention predictions](assets/personalization.png)
