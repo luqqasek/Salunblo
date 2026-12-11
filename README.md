@@ -179,6 +179,21 @@ includes all metrics, cohort sizes and evaluation protocols. Salunblo receives
 personal histories; external baselines do not. These results compare systems
 with different inputs and are not official leaderboard scores.
 
+### Can we just adapt DeepGaze through its API?
+
+Using the **same calibration histories, held-out queries and metric reductions**,
+we fitted DeepGaze MSDB's **13 adaptation parameters plus a history-derived
+spatial prior**, keeping shared networks frozen. Across 161 profiles and 3,544
+observations, Salunblo scored better on **all six metrics on all five datasets**.
+Adaptation improved DeepGaze's NSS everywhere, but Salunblo remained 7.3–25.9%
+ahead. WebSaliency measures pooled dataset adaptation, not individual personalization.
+
+This compares the tested systems with matched calibration data; their earlier
+training exposure still differs. See the [full matched comparison](benchmarks/deepgaze-matched-comparison.md)
+for scores, paired confidence intervals, settings, limitations and saved evidence.
+The [reproduction guide](benchmarks/deepgaze-matched-protocol.md) covers the included
+fitting/comparison script, required data and resumable execution.
+
 ### How much personal history helps
 
 The [history-length experiment](benchmarks/README.md#history-length-experiment)

@@ -45,6 +45,7 @@ def main():
         "benchmarks/*.md",
         "benchmarks/*.csv",
         "benchmarks/*.json",
+        "benchmarks/deepgaze-release-reference.json.gz",
         "benchmarks/*.png",
         ".github/workflows/*.yml",
     )

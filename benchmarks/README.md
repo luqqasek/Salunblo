@@ -13,6 +13,13 @@ reductions differ; compare scores only within the stated protocol.
   fixed queries, with paired uncertainty.
 - [Seven-model comparison](#seven-model-comparison): systems receiving different
   inputs, with the original release metric contract.
+- [Matched DeepGaze adaptation](deepgaze-matched-comparison.md): completed
+  comparison on the same histories and queries, all six metrics, paired
+  observer intervals and machine-readable results for 161 profiles.
+- [Matched DeepGaze adaptation protocol](deepgaze-matched-protocol.md): a runner
+  using the release's exact full histories, query cohort and six-metric reduction,
+  with paired observer intervals; reproduction and implementation details for
+  the completed matched comparison.
 
 ## History length experiment
 

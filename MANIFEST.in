@@ -7,6 +7,7 @@ recursive-include tools *.ps1
 include tools/requirements*.txt
 recursive-include assets *.png
 recursive-include benchmarks *.md *.csv *.json *.png
+include benchmarks/deepgaze-release-reference.json.gz
 include datasets/*.py datasets/*.md
 recursive-include tests *.py
 recursive-include src/salunblo/_vendor LICENSE* NOTICE* *.txt

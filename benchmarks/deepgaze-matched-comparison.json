@@ -1,0 +1,715 @@
+{
+  "complete": true,
+  "smoke": false,
+  "contract_sha256": "a0b4f96fe50ec962c0491bb68af5cf75736ef5967228b844fc899f8cc280b6c5",
+  "scores": {
+    "salunblo": {
+      "ueyes": {
+        "AUC": 0.8148508914079968,
+        "sAUC": 0.7195228139258004,
+        "NSS": 1.3842206721242019,
+        "CC": 0.3769593327362323,
+        "KLD": 1.5985993585209686,
+        "NLL": 13.015431636287936
+      },
+      "mobile_ui": {
+        "AUC": 0.7777431012526095,
+        "sAUC": 0.6975974599142996,
+        "NSS": 1.1590548655308968,
+        "CC": 0.3825168591295918,
+        "KLD": 1.350265395817138,
+        "NLL": 12.07802665832361
+      },
+      "adserp": {
+        "AUC": 0.9569906016124559,
+        "sAUC": 0.6160047901402558,
+        "NSS": 3.2640495725015697,
+        "CC": 0.3645267358586867,
+        "KLD": 1.9264630633014033,
+        "NLL": 12.909781522128142
+      },
+      "fiwi": {
+        "AUC": 0.866508954680612,
+        "sAUC": 0.7669551325824806,
+        "NSS": 1.9756839982053962,
+        "CC": 0.4412167390065745,
+        "KLD": 1.4692093002959876,
+        "NLL": 12.785952145947702
+      },
+      "websaliency": {
+        "AUC": 0.8575422852313626,
+        "sAUC": 0.7785820668348004,
+        "NSS": 1.756263021823023,
+        "CC": 0.7861073453360633,
+        "KLD": 0.36250232994910053,
+        "NLL": 12.738136550737396
+      }
+    },
+    "deepgaze_msdb": {
+      "ueyes": {
+        "AUC": 0.7515173122565444,
+        "sAUC": 0.6718605355288428,
+        "NSS": 0.9165422830151009,
+        "CC": 0.2672383092011796,
+        "KLD": 2.038374604129045,
+        "NLL": 13.54927319198221
+      },
+      "mobile_ui": {
+        "AUC": 0.6882645736179577,
+        "sAUC": 0.6024020145808435,
+        "NSS": 0.6256414228966951,
+        "CC": 0.22960349613739567,
+        "KLD": 1.8190285667857427,
+        "NLL": 12.70868454667395
+      },
+      "adserp": {
+        "AUC": 0.7917106738819375,
+        "sAUC": 0.5335125058026094,
+        "NSS": 0.9955710852448554,
+        "CC": 0.11455852291191948,
+        "KLD": 3.5180225492634842,
+        "NLL": 14.504869865662583
+      },
+      "fiwi": {
+        "AUC": 0.8449499409807905,
+        "sAUC": 0.7376158663578636,
+        "NSS": 1.6330954648857912,
+        "CC": 0.3810590316412761,
+        "KLD": 1.6102611979320138,
+        "NLL": 12.970965039805817
+      },
+      "websaliency": {
+        "AUC": 0.8388899412966595,
+        "sAUC": 0.7639029018805213,
+        "NSS": 1.519294457041642,
+        "CC": 0.690509513795301,
+        "KLD": 0.5157367107866297,
+        "NLL": 12.925389454877108
+      }
+    },
+    "deepgaze_adapted": {
+      "ueyes": {
+        "AUC": 0.7826908615116297,
+        "sAUC": 0.6690398548705572,
+        "NSS": 1.1039990955939578,
+        "CC": 0.3180074461100257,
+        "KLD": 1.7338906330706303,
+        "NLL": 13.185015593148897
+      },
+      "mobile_ui": {
+        "AUC": 0.7370101033091978,
+        "sAUC": 0.6327875477433869,
+        "NSS": 0.9202776354871536,
+        "CC": 0.32070233581835766,
+        "KLD": 1.4561837522616246,
+        "NLL": 12.231047857125489
+      },
+      "adserp": {
+        "AUC": 0.951480606136822,
+        "sAUC": 0.5649358486626205,
+        "NSS": 3.042153486112347,
+        "CC": 0.34046031309177327,
+        "KLD": 2.0351064881477097,
+        "NLL": 13.019257299560588
+      },
+      "fiwi": {
+        "AUC": 0.8498035133722358,
+        "sAUC": 0.7514374747624931,
+        "NSS": 1.7025830327556095,
+        "CC": 0.38995747941216835,
+        "KLD": 1.5846552152093363,
+        "NLL": 12.925725092714941
+      },
+      "websaliency": {
+        "AUC": 0.8481492588810693,
+        "sAUC": 0.760292667056084,
+        "NSS": 1.6320562550602997,
+        "CC": 0.730749110730718,
+        "KLD": 0.43081406374492204,
+        "NLL": 12.811142724871528
+      }
+    }
+  },
+  "paired": {
+    "adserp": {
+      "available": true,
+      "observers": 47,
+      "comparisons": {
+        "salunblo": {
+          "AUC": {
+            "delta": -0.005509995475634088,
+            "ci95": [
+              -0.008609866851613444,
+              -0.003232269136778201
+            ]
+          },
+          "sAUC": {
+            "delta": -0.051068941477635285,
+            "ci95": [
+              -0.08144349632981247,
+              -0.027406767279831545
+            ]
+          },
+          "NSS": {
+            "delta": -0.22189608638922298,
+            "ci95": [
+              -0.41750881982417426,
+              -0.04517370052678434
+            ]
+          },
+          "CC": {
+            "delta": -0.02406642276691354,
+            "ci95": [
+              -0.042268666906648426,
+              -0.007311683670737856
+            ]
+          },
+          "KLD": {
+            "delta": 0.108643424846306,
+            "ci95": [
+              0.06832117139757528,
+              0.14957014666398674
+            ]
+          },
+          "NLL": {
+            "delta": 0.10947577743244379,
+            "ci95": [
+              0.061678341537421785,
+              0.16301415654307885
+            ]
+          }
+        },
+        "deepgaze_msdb": {
+          "AUC": {
+            "delta": 0.1597699322548843,
+            "ci95": [
+              0.1419002158844738,
+              0.17955689862984128
+            ]
+          },
+          "sAUC": {
+            "delta": 0.031423342860010965,
+            "ci95": [
+              -0.01929914606607016,
+              0.08859534089610983
+            ]
+          },
+          "NSS": {
+            "delta": 2.0465824008674924,
+            "ci95": [
+              1.7369607629653847,
+              2.4940279033954216
+            ]
+          },
+          "CC": {
+            "delta": 0.22590179017985382,
+            "ci95": [
+              0.1932424415982484,
+              0.26563021457681263
+            ]
+          },
+          "KLD": {
+            "delta": -1.4829160611157748,
+            "ci95": [
+              -1.7000677258120909,
+              -1.2926806667357529
+            ]
+          },
+          "NLL": {
+            "delta": -1.4856125661019954,
+            "ci95": [
+              -1.6867095059183792,
+              -1.304707144797072
+            ]
+          }
+        }
+      }
+    },
+    "fiwi": {
+      "available": true,
+      "observers": 11,
+      "comparisons": {
+        "salunblo": {
+          "AUC": {
+            "delta": -0.01670544130837606,
+            "ci95": [
+              -0.026230177014503656,
+              -0.008880785864990916
+            ]
+          },
+          "sAUC": {
+            "delta": -0.015517657819987445,
+            "ci95": [
+              -0.034056589305712065,
+              -0.0014733094880904469
+            ]
+          },
+          "NSS": {
+            "delta": -0.2731009654497868,
+            "ci95": [
+              -0.41885693681513825,
+              -0.14880892111930646
+            ]
+          },
+          "CC": {
+            "delta": -0.051259259594406054,
+            "ci95": [
+              -0.07378301354386751,
+              -0.02999432276059851
+            ]
+          },
+          "KLD": {
+            "delta": 0.11544591491334884,
+            "ci95": [
+              0.06912118569566497,
+              0.16184683400302294
+            ]
+          },
+          "NLL": {
+            "delta": 0.1397729467672403,
+            "ci95": [
+              0.07883643092284484,
+              0.20719840858801508
+            ]
+          }
+        },
+        "deepgaze_msdb": {
+          "AUC": {
+            "delta": 0.004853572391445442,
+            "ci95": [
+              -0.0018216781100557496,
+              0.01148660190717434
+            ]
+          },
+          "sAUC": {
+            "delta": 0.013821608404629425,
+            "ci95": [
+              0.0020843213327006267,
+              0.02519556707961785
+            ]
+          },
+          "NSS": {
+            "delta": 0.06948756786981802,
+            "ci95": [
+              -0.040237020995903636,
+              0.1907172644680926
+            ]
+          },
+          "CC": {
+            "delta": 0.008898447770892296,
+            "ci95": [
+              -0.012518045582610417,
+              0.03272750472068154
+            ]
+          },
+          "KLD": {
+            "delta": -0.025605982722677535,
+            "ci95": [
+              -0.08233241040139205,
+              0.03291281127585309
+            ]
+          },
+          "NLL": {
+            "delta": -0.04523994709087813,
+            "ci95": [
+              -0.10772795394022679,
+              0.01921081217386665
+            ]
+          }
+        }
+      }
+    },
+    "mobile_ui": {
+      "available": true,
+      "observers": 30,
+      "comparisons": {
+        "salunblo": {
+          "AUC": {
+            "delta": -0.04073299794341165,
+            "ci95": [
+              -0.04741113056851295,
+              -0.03424905622684668
+            ]
+          },
+          "sAUC": {
+            "delta": -0.0648099121709127,
+            "ci95": [
+              -0.0743872875736206,
+              -0.05521028911040262
+            ]
+          },
+          "NSS": {
+            "delta": -0.23877723004374324,
+            "ci95": [
+              -0.2784718053328251,
+              -0.20039131312943304
+            ]
+          },
+          "CC": {
+            "delta": -0.06181452331123416,
+            "ci95": [
+              -0.07163959113706524,
+              -0.052578360809197096
+            ]
+          },
+          "KLD": {
+            "delta": 0.1059183564444864,
+            "ci95": [
+              0.08553672665853627,
+              0.12762989723725301
+            ]
+          },
+          "NLL": {
+            "delta": 0.1530211988018808,
+            "ci95": [
+              0.12269513237144576,
+              0.18367487440979546
+            ]
+          }
+        },
+        "deepgaze_msdb": {
+          "AUC": {
+            "delta": 0.0487455296912401,
+            "ci95": [
+              0.03449555085831165,
+              0.0641625474484146
+            ]
+          },
+          "sAUC": {
+            "delta": 0.030385533162543377,
+            "ci95": [
+              0.016481294986058204,
+              0.04609183347560528
+            ]
+          },
+          "NSS": {
+            "delta": 0.2946362125904586,
+            "ci95": [
+              0.21861273035492543,
+              0.37443231205356586
+            ]
+          },
+          "CC": {
+            "delta": 0.091098839680962,
+            "ci95": [
+              0.06772984563301071,
+              0.11460101843529909
+            ]
+          },
+          "KLD": {
+            "delta": -0.3628448145241181,
+            "ci95": [
+              -0.4337882708417374,
+              -0.290322845051561
+            ]
+          },
+          "NLL": {
+            "delta": -0.4776366895484615,
+            "ci95": [
+              -0.5729296075368663,
+              -0.3837453960279479
+            ]
+          }
+        }
+      }
+    },
+    "ueyes": {
+      "available": true,
+      "observers": 18,
+      "comparisons": {
+        "salunblo": {
+          "AUC": {
+            "delta": -0.032160029896367154,
+            "ci95": [
+              -0.03693156377760774,
+              -0.027315862625689313
+            ]
+          },
+          "sAUC": {
+            "delta": -0.05048295905524319,
+            "ci95": [
+              -0.05880422091019812,
+              -0.04149511102948273
+            ]
+          },
+          "NSS": {
+            "delta": -0.2802215765302438,
+            "ci95": [
+              -0.32536596923719263,
+              -0.23373925649153804
+            ]
+          },
+          "CC": {
+            "delta": -0.05895188662620659,
+            "ci95": [
+              -0.06757803953606031,
+              -0.049208876275293384
+            ]
+          },
+          "KLD": {
+            "delta": 0.13529127454966164,
+            "ci95": [
+              0.1098491486690553,
+              0.1581815625621867
+            ]
+          },
+          "NLL": {
+            "delta": 0.16958395686095998,
+            "ci95": [
+              0.14167199975727268,
+              0.19442612660645767
+            ]
+          }
+        },
+        "deepgaze_msdb": {
+          "AUC": {
+            "delta": 0.031173549255085295,
+            "ci95": [
+              0.021218637453646792,
+              0.040899167646989656
+            ]
+          },
+          "sAUC": {
+            "delta": -0.00282068065828565,
+            "ci95": [
+              -0.010373840585370145,
+              0.004195879044765385
+            ]
+          },
+          "NSS": {
+            "delta": 0.18745681257885705,
+            "ci95": [
+              0.1387474232997014,
+              0.23502506042304244
+            ]
+          },
+          "CC": {
+            "delta": 0.05076913690884614,
+            "ci95": [
+              0.03858485729553638,
+              0.06239195406877299
+            ]
+          },
+          "KLD": {
+            "delta": -0.3044839710584153,
+            "ci95": [
+              -0.35817367192328936,
+              -0.2520978190520364
+            ]
+          },
+          "NLL": {
+            "delta": -0.36425759883331005,
+            "ci95": [
+              -0.4310729351467153,
+              -0.29844801025896456
+            ]
+          }
+        }
+      }
+    },
+    "websaliency": {
+      "available": false,
+      "reason": "Pooled dataset; no verified observer clusters"
+    }
+  },
+  "evidence": {
+    "completed_at_utc": "2026-12-11T14:35:58.727335+00:00",
+    "cohort": {
+      "smoke": false,
+      "profiles": 161,
+      "observations": 3544,
+      "images": 634,
+      "datasets": {
+        "adserp": {
+          "profiles": 47,
+          "verified_observers": 47,
+          "queries": 280,
+          "history_images_min": 10,
+          "history_images_max": 20,
+          "pooled_dataset": false
+        },
+        "fiwi": {
+          "profiles": 11,
+          "verified_observers": 11,
+          "queries": 1526,
+          "history_images_min": 10,
+          "history_images_max": 10,
+          "pooled_dataset": false
+        },
+        "mobile_ui": {
+          "profiles": 30,
+          "verified_observers": 30,
+          "queries": 938,
+          "history_images_min": 33,
+          "history_images_max": 86,
+          "pooled_dataset": false
+        },
+        "ueyes": {
+          "profiles": 72,
+          "verified_observers": 18,
+          "queries": 742,
+          "history_images_min": 18,
+          "history_images_max": 70,
+          "pooled_dataset": false
+        },
+        "websaliency": {
+          "profiles": 1,
+          "verified_observers": 0,
+          "queries": 58,
+          "history_images_min": 353,
+          "history_images_max": 353,
+          "pooled_dataset": true
+        }
+      }
+    },
+    "recipe": {
+      "seed": 7,
+      "lr": 0.01,
+      "milestones": [
+        6,
+        20,
+        24,
+        25,
+        27
+      ],
+      "minimum_learning_rate": 5e-05,
+      "batch_size": 1,
+      "pixel_per_dva": 35.0,
+      "max_side": 1024,
+      "prior": "support-only KDE; leave-one-image-out during fitting",
+      "weights": "final epoch; no query-based model selection",
+      "geometry": "Salunblo DeepGaze adapter, including minimum 32px backbone sides"
+    },
+    "protocol": {
+      "version": 1,
+      "metrics": [
+        "AUC",
+        "sAUC",
+        "NSS",
+        "CC",
+        "KLD",
+        "NLL"
+      ],
+      "point_mean": [
+        "AUC",
+        "sAUC",
+        "NSS",
+        "NLL"
+      ],
+      "pair_mean": [
+        "CC",
+        "KLD"
+      ],
+      "auc": "pysaliency full-pixel negatives, half credit for ties",
+      "sauc": "same dataset/split evaluated fixations on all OTHER image contents; rescale coordinates; no model-dependent center-bias correction",
+      "cc_kld": "empirical Gaussian sigma=23.99 reflect; probability predictions Gaussian sigma=24 constant; classical maps unchanged",
+      "kld": "KL(empirical || prediction), natural log, MIT regularizers 2.2204e-16",
+      "nll": "nats per fixation; native log-density normalized; classical nonnegative scores normalized with fixed 1e-12 uniform mixture",
+      "exclusions": "support excluded per person-image, identically for all seven models",
+      "websaliency_exception": "Existing prepared records pool observers per image (no verified identities); retain these exact records for all models; Salunblo uses its saved dataset profile, not a claimed individual profile",
+      "splits": {
+        "ueyes": "test",
+        "mobile_ui": "test",
+        "websaliency": "test",
+        "fiwi": "external_validation",
+        "adserp": "external_validation"
+      }
+    },
+    "environment": {
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "pysaliency": "0.2.22",
+      "Pillow": "13.0.0",
+      "scikit-learn": "1.9.1"
+    },
+    "device": "cuda:0",
+    "threads": 4,
+    "optimization": "native-fp32-cache-and-compact-checkpoints-v1",
+    "contract_signature": "24ed72f97cea304549212a236e209cd50947ef4994e841471f1817a8b8463730",
+    "cohort_sha256": "03afd0ca967df1e9430998381fe97e7e35fb9eecb522fb6544d677a317c09f9d",
+    "plan_sha256": "2e4eec6a92c8775ecf83897ad76b17033cba07821d4a5b84ff69ca5f1d634d47",
+    "source_archive_sha256": "164854f2170cc5bcd4349e0dba514d70cdd136e469829120c47deeb62031e1ff",
+    "bundle_sha256": "8f397c1b8ee0b96cd6a9ddd2b38feb4d73d8cb11893ff7654c7ea66cc2b016a5",
+    "code_sha256": {
+      "scripts/benchmark_deepgaze_salunblo.py": "eaf7d30e6c4e2b63a193c0e7339df917a148aee278b0415346a875a618c887e6",
+      "scripts/compare_salunblo_personal.py": "67183b2540a34f9e37f823a6f0eeed8a9d49764fd4a12d3f179c50efdf9337d4",
+      "scripts/evaluate_salunblo_external.py": "f0125048ea272fb6ade424447d335268a590445fa1d8a0a8fcd82a70348bb5a5",
+      "scripts/deepgaze_benchmark_progress.py": "8d24d2e357fadd7619ffba3ad05d404a6cd69a12ddb4be105b59b327ed03fff5",
+      "scripts/deepgaze_fast_fit.py": "015f995e2e383909895b9a3baa3529fbc29029884ea9dd17b90b7574ad4e0acb",
+      "scripts/migrate_deepgaze_fit.py": "28366dcaadf7f7d3d5357df017a2957c66b3b379c735b9edfd4afd2422a21f45",
+      "Salunblo/src/salunblo/__init__.py": "72cc574bdc064b493ae217e5889cd6ad3240b385e462f182145072a1cbbff909",
+      "Salunblo/src/salunblo/_bandwidth.py": "0db989a75fca90ede35426ad36ccbe2996bc419ac41043c96c6a88b3d9bf1c64",
+      "Salunblo/src/salunblo/_composition.py": "a0742d00c7d576579540275c9c8d24418369c2c149c94db63c1eae3d11a0b06b",
+      "Salunblo/src/salunblo/_deepgaze.py": "a99866aa018946bae767af9be5013df13ed604201f72adc68e6918fcfd0536e9",
+      "Salunblo/src/salunblo/_device.py": "7e58e687f0d8851c90def711b80b7587c60d6465a0686679f659fa2cab205764",
+      "Salunblo/src/salunblo/_download.py": "478941855f08b6b54206309917626d6a4c6385cb1c6c481b068bf3a883c22844",
+      "Salunblo/src/salunblo/_kde.py": "42a0a0537c4def8d82cd77e91e0d0deb32c138d07a475c810e710a9d8bc8b336",
+      "Salunblo/src/salunblo/_math.py": "3e35420b38c20f3bc1c83db8fd091c4dc067d274d8a8daddde2b70654c40cf36",
+      "Salunblo/src/salunblo/_networks.py": "4d54ce4941506671cb2e7fc042c80900adee9ee9bda1854105fd5c535ba3b5b0",
+      "Salunblo/src/salunblo/_progress.py": "0b6ef9155fde08d9aa6c6249562f05c1008f077ccec0198ab0bbf711c72dab92",
+      "Salunblo/src/salunblo/_provider.py": "4ba9e373bec4c425f85bf41faba45665cf0a45d9dcb9a740994e267281d36bd7",
+      "Salunblo/src/salunblo/_vendor/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "Salunblo/src/salunblo/_vendor/clip_resnet.py": "eb8a96ac3fc47e8927a0d7799f042182de72f0e83b1832cacd93d99158e95736",
+      "Salunblo/src/salunblo/_vendor/dinov2/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/__init__.py": "0fe6a0bdf39f530e53ad5d690c6394e2b51f0e08599867fa1e286941acca6e37",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/attention.py": "b625eb1fa38d8170e3a309699e3b6fe357f156164789582da7534b3d48f2e215",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/block.py": "a9e6ac91c69ea2cdb7f5d8d90ae2c6fcd57cc71bbef4bd77aed6d2487bfe685e",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/dino_head.py": "df18c40e19cb5e294374e2382fe5fd628b3c75664725696f54828d306258197a",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/drop_path.py": "22b7b071f1ad9fdb3aeb85a2d5da63ee2e1cf4e8bec1090986415a505fe87c55",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/layer_scale.py": "7f50b4b1432c31341d525d9a4e9f7369cb7dabaec444358fb799a10fab9dd55a",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/mlp.py": "8d1040cf6fbf03c33eb19f8ab3f24c41632b4a1b10d13c09c425261e811d9444",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/patch_embed.py": "08e65fe5c81d02c72c7ebb0ea81f8e653a866872c18423464c16bf8365d33aa1",
+      "Salunblo/src/salunblo/_vendor/dinov2/layers/swiglu_ffn.py": "ede756599405ba5ce74259aff59abae3a7bf086b480ddd396349cf7d2a681f53",
+      "Salunblo/src/salunblo/_vendor/dinov2/models/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "Salunblo/src/salunblo/_vendor/dinov2/models/vision_transformer.py": "9c0a7a4f920ac73686c01ca02c5e0af09c9c8b2e686104b6313e22f1271e72e9",
+      "Salunblo/src/salunblo/_weights.py": "08f4d22a0a79145af98d9f43cc495c8cd8624cf85005638aa94e7250fad91d32",
+      "Salunblo/src/salunblo/api.py": "219cf2fceb3c995e22be241a616fd2dae3f7c46a184acf84866bbfbc5651ac85",
+      "Salunblo/src/salunblo/imaging.py": "6dc666703a49a06950fa60add63bfbb5d0686ee33a1425f0645510fc2c4af010",
+      "Salunblo/src/salunblo/profile.py": "81e902f6ae43ef779b070e26cd1cad3785ffc8aea0ac75cb7640105e52bf097d",
+      "Salunblo/src/salunblo/training/__init__.py": "4b4d2a74a0c66698453be313534dab9adc149f84694478546af33350e32f1087",
+      "Salunblo/src/salunblo/training/aggregation.py": "1a4caef0021b2fe60cd542e0cb3adec3d167ed3f2915ab9ddd5584c965c9e224",
+      "Salunblo/src/salunblo/training/artifacts.py": "41d5fd7b89adf7a26d5ba4f422334000bd1d2507ed2eb755e0f13f45d0203315",
+      "Salunblo/src/salunblo/training/base.py": "f70f9e1350f81f6f5d409d8812e1c47cb52fda6196fdb313c9f2888367316482",
+      "Salunblo/src/salunblo/training/cache.py": "e55520cf1ea09f77da65ad9212b993574473bd5e64b5e527c03e034acf7ad04a",
+      "Salunblo/src/salunblo/training/composition.py": "66835bfee95a05e1441153101079707aa9be9964078c9cd97ff57e9b2461ae6c",
+      "Salunblo/src/salunblo/training/conditional.py": "0d10251b451f408ecc606bd044298c74a66b6b347ed376fe68b82ace64cbc5f8",
+      "Salunblo/src/salunblo/training/engine.py": "631f10edf32020a557840df2319f53d0ca0fa3382e9ff531bd530426d73a23d4",
+      "Salunblo/src/salunblo/training/evaluate.py": "880258244e9a04b3cac061210aa00b5a49abe44167f45453e3ceac30875dda0e",
+      "Salunblo/src/salunblo/training/identity.py": "2fa78678c3a0743cd78558cd1fdd4ace7355712379ba83e07a4c2163d0e2bfc8",
+      "Salunblo/src/salunblo/training/io.py": "06c7f465adeea791dd9cf2e47e437287b03f7efed8d064129c2e63754689addd",
+      "Salunblo/src/salunblo/training/metrics.py": "a9efc73849c1a8fb4d3762ac7ba84277cc8b1bde77b9d5abf34d83688577b509",
+      "Salunblo/src/salunblo/training/prepare.py": "cdf6b2b1c132e3d9d1fc9705f29dd6f4e1d6a8e0f2054aef3d4153f50b82c128",
+      "Salunblo/src/salunblo/training/pretrained.py": "9a5185aee1dac466fe66971ecfe374cc87e8fbb3a64902fc6d9fc4aaa32a3d1e",
+      "Salunblo/src/salunblo/training/run.py": "2ad72d207ef7ad6796e19859143b5a4ca5db858ec891102f3b22c92888de0fba"
+    },
+    "source_files": {
+      "runs/deepgaze_salunblo_fast/results.json": "db7a38ae5f2afb3251e5defb34acd4afd65770f0674033e733b0b1c566134611",
+      "runs/deepgaze_salunblo_fast/metrics.csv": "60c65b14d277717ce09c763174b49e8dfdd5df977ab727d5b05f92439e51637a",
+      "runs/deepgaze_salunblo_fast/audit.json": "9157f27d9a6a8d36d2dce512579478a58178a3a84c013f1cebeb23c2fe3e47a0",
+      "runs/deepgaze_salunblo_fast/plan.json": "6adef58c6ecf93d8c5ab067bec686bc7049ee4671bade91c017e97f3a11f052d",
+      "runs/deepgaze_salunblo_fast/contract.json": "947b4acc912ed66556d5a808b124acac880965eef4eee7bfe5526f15acf4b5b1",
+      "runs/deepgaze_salunblo_fast/migration.json": "247a129e5a9c1e143dea57f64eb6652567dcbf66d85c761f7261f5686dfe658a",
+      "runs/deepgaze_salunblo_fast/progress-repair.json": "132245cd61e4a0c75bd6f7e06c3c0c805019777c0329b1968d35bcbaa53cfd79"
+    },
+    "uncertainty": {
+      "method": "paired observer-cluster percentile bootstrap",
+      "draws": 10000,
+      "seed": 493,
+      "confidence": 0.95,
+      "multiplicity_adjusted": false
+    },
+    "availability": "Aggregate evidence is included here. Per-query records, histories, checkpoints and the runner remain in the parent research workspace; source datasets are not redistributed.",
+    "reference_statistics": {
+      "file": "deepgaze-release-reference.json.gz",
+      "sha256": "6b32dc370e7bdd37c5e12c5cc0f81c5b5c7eac6aba0c0e1610966e8e8a7bd72f",
+      "observations_per_model": 3544,
+      "models": [
+        "salunblo",
+        "deepgaze_msdb"
+      ],
+      "contents": "Query IDs, dataset/image IDs, fixation counts and metric sufficient statistics; no images or fixation coordinates."
+    }
+  }
+}

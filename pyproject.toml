@@ -37,6 +37,7 @@ Releases = "https://github.com/luqqasek/Salunblo/releases"
 [project.optional-dependencies]
 dev = ["pytest>=7", "build", "twine", "psutil>=5.9", "ruff==0.14.10"]
 benchmark = ["matplotlib>=3.7,<3.10", "contourpy<1.4", "psutil>=5.9"]
+deepgaze-benchmark = ["matplotlib>=3.7,<3.10", "contourpy<1.4", "pandas>=1.5,<3", "ipython>=8", "tensorboard>=2", "lmdb>=1.4"]
 training = ["requests>=2.31", "gdown>=5.2", "remotezip>=0.12", "wandb>=0.19", "psutil>=5.9", "pandas>=1.5,<3", "rarfile>=4"]
 
 [tool.setuptools.packages.find]
